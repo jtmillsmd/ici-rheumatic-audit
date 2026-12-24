@@ -1,0 +1,8 @@
+nct,pmid,location,term,family,scope,matched_trial,pubmed
+NCT01274338,36029412,abstract,arthralgia,arthralgia,symptom,0,https://pubmed.ncbi.nlm.nih.gov/36029412/
+NCT02362594,29658430,abstract,myositis,myositis,specific,1,https://pubmed.ncbi.nlm.nih.gov/29658430/
+NCT02908672,32534646,abstract,arthralgia,arthralgia,symptom,0,https://pubmed.ncbi.nlm.nih.gov/32534646/
+NCT03043872,40331625,abstract,dry mouth,dryness,symptom,0,https://pubmed.ncbi.nlm.nih.gov/40331625/
+NCT03726879,42785163,abstract,arthralgia,arthralgia,symptom,1,https://pubmed.ncbi.nlm.nih.gov/42785163/
+NCT04246177,39798578,abstract,myositis,myositis,specific,0,https://pubmed.ncbi.nlm.nih.gov/39798578/
+NCT05665595,41698381,abstract,myositis,myositis,specific,0,https://pubmed.ncbi.nlm.nih.gov/41698381/

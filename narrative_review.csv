@@ -1,0 +1,16 @@
+nct,pmid,section,index,term,family,reason
+NCT02008227,27979383,Results,23,myalgia,myalgia,Comparative description of symptoms by study arm.
+NCT02362594,32946353,RESULTS / Updated RFS,25,myositis,myositis,Fatal event referenced in recurrence analysis. Also discussed in safety results.
+NCT02362594,32946353,RESULTS / Safety,36,myositis,myositis,One treatment-related fatal myositis in the pembrolizumab arm. The preceding narrative concerns the same report.
+NCT02362594,32946353,RESULTS / Safety,37,sarcoidosis,sarcoid,"Grade 1 or 2 sarcoidosis, 1.2% vs 0%."
+NCT03016312,35013615,RESULTS / Safety,11,myositis,myositis,Safety result in the atezolizumab plus enzalutamide group.
+NCT03358472,39054467,Results,26,arthralgia,arthralgia,Symptom mentioned among safety outcomes.
+NCT03517449,35045221,DISCUSSION,24,arthralgia,arthralgia,Discussion of common toxicities across treatment groups.
+NCT03635983,37651676,RESULTS / Safety,28,myositis,myositis,Treatment-related death in the nivolumab monotherapy arm.
+NCT03635983,37651676,DISCUSSION,32,arthralgia,arthralgia,Discussion of adverse events in the combination arm.
+NCT03726879,42785163,Results / Safety,24,arthralgia,arthralgia,"Adjuvant-phase percentages, 20.7% vs 17.1%."
+NCT03907488,39413375,Results / Safety,14,arthralgia,arthralgia,Comparison of adverse events across arms.
+NCT04099251,37845511,Results / Safety,24,myositis,myositis,"Combined myositis/rhabdomyolysis label, 5 of 524 with nivolumab in this narrative. No isolated count inferred."
+NCT04194944,37870973,RESULTS / ADVERSE EVENTS,18,dry mouth,dryness,Dry mouth reported with no grade 3 or higher events.
+NCT05002569,41109920,Results / Exposure and safety,10,arthralgia,arthralgia,"Symptom among common events, 13.3% with combination."
+NCT05002569,41109920,Results / Exposure and safety,10,immune-mediated myositis,myositis,Exposure and safety results. One nivolumab recipient had both immune-mediated myocarditis and myositis.

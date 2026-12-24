@@ -1,0 +1,105 @@
+{
+  "total": 294,
+  "groups": 842,
+  "phase": {
+    "PHASE3": 281,
+    "PHASE2/PHASE3": 13
+  },
+  "trials_with_terms": 285,
+  "term_rows": 1369,
+  "group_stats": 4170,
+  "missing_counts": 53,
+  "stage": {
+    "matched": 92,
+    "linked_without_accessible_xml": 62,
+    "full_text_not_eligible_for_review": 22,
+    "reviewed_no_eligible_report": 72,
+    "no_pubmed_link_found": 46
+  },
+  "candidate_pairs": 1056,
+  "candidate_pmids": 925,
+  "linked_trials": 248,
+  "distinct_xml": 455,
+  "trials_xml": 186,
+  "review_pairs": 352,
+  "decisions": {
+    "include": 116,
+    "exclude": 231,
+    "uncertain": 5
+  },
+  "qualified_reports": 116,
+  "qualified_pairs": 116,
+  "matched_trials": 92,
+  "supplement_trials": 42,
+  "supplement_reports": 44,
+  "supplement_files": 93,
+  "main_hits": {
+    "table": 58,
+    "body": 15,
+    "footnote": 1
+  },
+  "supp_hits": {
+    "safety_result": 44,
+    "other": 197,
+    "explicit_zero": 1,
+    "interim_alert": 1
+  },
+  "supp_flags": {
+    "metadata_not_pmc_oa": 42,
+    "screened": 93,
+    "no_candidate_media": 30,
+    "unsupported_member": 4,
+    "no_extractable_text": 1,
+    "unsupported_format": 1
+  },
+  "specific_trial_families": 94,
+  "specific_also_in_publication": 14,
+  "specific_main_only_search": 10,
+  "specific_registry_only": 80,
+  "specific_supplement_added": 4,
+  "extra_specific_publication": 10,
+  "thresholds": [
+    {
+      "threshold_pct": 0,
+      "trials": 14,
+      "serious_specific": 3,
+      "other_specific": 4
+    },
+    {
+      "threshold_pct": 2,
+      "trials": 1,
+      "serious_specific": 1,
+      "other_specific": 1
+    },
+    {
+      "threshold_pct": 3,
+      "trials": 2,
+      "serious_specific": 1,
+      "other_specific": 0
+    },
+    {
+      "threshold_pct": 5,
+      "trials": 277,
+      "serious_specific": 155,
+      "other_specific": 4
+    }
+  ],
+  "matched_primary": {
+    "cohort": "matched",
+    "eligible_trials": 92,
+    "family": "specific",
+    "registry": 55,
+    "serious": 54,
+    "nonserious": 3,
+    "article": 12,
+    "appendix": 6,
+    "either_publication": 17,
+    "same_family_both": 10,
+    "registry_and_article": 8,
+    "registry_and_either": 12,
+    "registry_only": 43,
+    "publication_only": 5,
+    "neither": 32,
+    "incremental_appendix": 5
+  }
+}

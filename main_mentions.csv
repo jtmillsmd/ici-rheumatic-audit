@@ -1,0 +1,192 @@
+nct,pmid,pmcid,location,locator,index,term,family,scope
+NCT00094653,25214238,PMC4173059,body,body,24,rheumatoid arthritis,arthritis,specific
+NCT00861614,24831977,PMC4418935,table,Table 3,19,arthralgia,arthralgia,symptom
+NCT01274338,36029412,PMC9839512,body,body,3,joint pain,arthralgia,symptom
+NCT01274338,36029412,PMC9839512,body,body,23,arthralgia,arthralgia,symptom
+NCT01274338,36029412,PMC9839512,body,body,25,arthralgia,arthralgia,symptom
+NCT01274338,36029412,PMC9839512,body,body,31,arthralgia,arthralgia,symptom
+NCT01642004,26028407,PMC4681400,table,Table 3,9,arthralgia,arthralgia,symptom
+NCT01642004,26028407,PMC4681400,table,Table 3,14,myalgia,myalgia,symptom
+NCT01673867,26412456,PMC5705936,table,Table 3,9,myalgia,myalgia,symptom
+NCT01844505,26027431,PMC5698905,table,Table 3,17,arthralgia,arthralgia,symptom
+NCT01844505,28889792,PMC5706778,table,Table 2,17,arthralgia,arthralgia,symptom
+NCT02008227,27979383,PMC6886121,body,body,23,myalgia,myalgia,symptom
+NCT02105636,28651929,PMC6461049,body,body,14,dry mouth,dryness,symptom
+NCT02105636,28651929,PMC6461049,body,body,30,dry mouth,dryness,symptom
+NCT02105636,28651929,PMC6461049,body,body,41,dry mouth,dryness,symptom
+NCT02231749,39098455,PMC11907766,table,Table 2.,13,arthralgia,arthralgia,symptom
+NCT02256436,28212060,PMC5635424,table,Table 2,61,myositis,myositis,specific
+NCT02256436,31050707,PMC6594457,table,Table 2.,14,arthralgia,arthralgia,symptom
+NCT02362594,31895407,PMC6990933,table,Table 2.,13,sarcoidosis,sarcoid,specific
+NCT02362594,31895407,PMC6990933,table,Table 2.,25,myositis,myositis,specific
+NCT02362594,31895407,PMC6990933,body,body,7,sarcoidosis,sarcoid,specific
+NCT02362594,31895407,PMC6990933,body,body,7,myositis,myositis,specific
+NCT02362594,32946353,PMC7676886,body,body,25,myositis,myositis,specific
+NCT02362594,32946353,PMC7676886,body,body,36,myositis,myositis,specific
+NCT02362594,32946353,PMC7676886,body,body,37,sarcoidosis,sarcoid,specific
+NCT02366143,36795388,PMC9936386,table,Table 2.,15,myositis,myositis,specific
+NCT02366143,36795388,PMC9936386,table,Table 2.,18,vasculitis,vasculitis,specific
+NCT02367781,36795388,PMC9936386,table,Table 2.,15,myositis,myositis,specific
+NCT02367781,36795388,PMC9936386,table,Table 2.,18,vasculitis,vasculitis,specific
+NCT02370498,34363528,PMC8502140,body,body,6,dry mouth,dryness,symptom
+NCT02370498,37037952,PMC10613141,body,body,38,myositis,myositis,specific
+NCT02388906,34452930,PMC8404438,body,body,32,sarcoidosis,sarcoid,specific
+NCT02388906,34452930,PMC8404438,body,body,32,myositis,myositis,specific
+NCT02420821,32127394,PMC8407399,table,Table 2.,13,dry mouth,dryness,symptom
+NCT02420821,32127394,PMC8407399,body,body,7,dry mouth,dryness,symptom
+NCT02420821,32127394,PMC8407399,body,body,19,dry mouth,dryness,symptom
+NCT02450331,33721560,PMC8495594,table,Table 2.,7,arthralgia,arthralgia,symptom
+NCT02450331,33721560,PMC8495594,table,Table 2.,43,arthritis,arthritis_unspecified,broad
+NCT02450331,33721560,PMC8495594,table,Table 2.,44,myalgia,myalgia,symptom
+NCT02450331,33721560,PMC8495594,table,Table 2.,45,polymyalgia rheumatica,pmr,specific
+NCT02486718,41416818,PMC12951087,table,TABLE 3,13,myositis,myositis,specific
+NCT02486718,41416818,PMC12951087,table,TABLE 3,14,myositis,myositis,specific
+NCT02494583,37037952,PMC10613141,body,body,38,myositis,myositis,specific
+NCT02563002,35427471,PMC9533375,table,Table 2.,7,arthralgia,arthralgia,symptom
+NCT02578680,32914866,PMC7692929,table,Table 4,17,myositis,myositis,specific
+NCT02603432,34973108,PMC8816770,table,Table 6,17,arthralgia,arthralgia,symptom
+NCT02603432,38728337,PMC11086848,table,Table 2,4,myositis,myositis,specific
+NCT02603432,38728337,PMC11086848,table,Table 2,4,arthralgia,arthralgia,symptom
+NCT02657434,36795388,PMC9936386,table,Table 2.,15,myositis,myositis,specific
+NCT02657434,36795388,PMC9936386,table,Table 2.,18,vasculitis,vasculitis,specific
+NCT02684006,30779531,PMC6716603,table,Table 3.,16,arthralgia,arthralgia,symptom
+NCT02684006,37104931,PMC10265611,table,Table 1,13,arthralgia,arthralgia,symptom
+NCT02684006,37104931,PMC10265611,table,Table 2,13,arthralgia,arthralgia,symptom
+NCT02684006,37104931,PMC10265611,table,Table 3,15,myositis,myositis,specific
+NCT02684006,37104931,PMC10265611,table,Table 3,16,immune-mediated arthritis,arthritis,specific
+NCT02684006,41912436,PMC13148885,body,body,101,myositis,myositis,specific
+NCT02775435,32914866,PMC7692929,table,Table 4,17,myositis,myositis,specific
+NCT02775435,34661177,PMC8503629,table,Table 3,16,arthralgia,arthralgia,symptom
+NCT02775435,34661177,PMC8503629,table,Table 3,28,myositis,myositis,specific
+NCT02775435,37183528,PMC10394135,table,TABLE 4,23,arthralgia,arthralgia,symptom
+NCT02775435,43214368,PMC13882980,table,Table 3,19,arthralgia,arthralgia,symptom
+NCT02775435,43214368,PMC13882980,table,Table 3,31,myositis,myositis,specific
+NCT02819518,39266535,PMC11393332,table,Table 2,46,vasculitis,vasculitis,specific
+NCT02853331,29439857,PMC6860026,table,Table 2:,14,arthralgia,arthralgia,symptom
+NCT02853331,29439857,PMC6860026,table,Table 2:,25,dry mouth,dryness,symptom
+NCT02853331,29439857,PMC6860026,table,Table 2:,36,myalgia,myalgia,symptom
+NCT02853331,29439857,PMC6860026,table,Table 3:,12,arthralgia,arthralgia,symptom
+NCT03016312,35013615,PMC9406237,body,body,11,myositis,myositis,specific
+NCT03036488,37966841,PMC10652156,table,Table 2.,19,myalgia,myalgia,symptom
+NCT03036488,37966841,PMC10652156,table,Table 2.,34,vasculitis,vasculitis,specific
+NCT03036488,37966841,PMC10652156,table,Table 2.,48,arthralgia,arthralgia,symptom
+NCT03036488,41536071,PMC13045266,table,TABLE 2,25,arthralgia,arthralgia,symptom
+NCT03036488,41536071,PMC13045266,table,TABLE 3,14,vasculitis,vasculitis,specific
+NCT03036488,42743832,PMC13597290,table,Table 2,19,myalgia,myalgia,symptom
+NCT03036488,42743832,PMC13597290,table,Table 3,15,vasculitis,vasculitis,specific
+NCT03040999,41122636,PMC12535876,body,body,10,dry mouth,dryness,symptom
+NCT03043872,33826027,PMC8134304,table,Table 5,24,vasculitis,vasculitis,specific
+NCT03043872,40331625,PMC12077470,table,Table 2.,10,dry mouth,dryness,symptom
+NCT03043872,40331625,PMC12077470,body,body,9,dry mouth,dryness,symptom
+NCT03043872,40331625,PMC12077470,body,body,22,dry mouth,dryness,symptom
+NCT03043872,40331625,PMC12077470,body,body,23,dry mouth,dryness,symptom
+NCT03043872,40331625,PMC12077470,body,body,24,dry mouth,dryness,symptom
+NCT03043872,40331625,PMC12077470,body,body,27,dry mouth,dryness,symptom
+NCT03055013,38942046,PMC11323681,table,Table 2,12,arthralgia,arthralgia,symptom
+NCT03055013,38942046,PMC11323681,table,Table 2,25,myalgia,myalgia,symptom
+NCT03055013,38942046,PMC11323681,table,Table 2,56,myositis,myositis,specific
+NCT03088540,40323717,PMC12051739,table,TABLE 3,15,arthralgia,arthralgia,symptom
+NCT03088540,40323717,PMC12051739,table,TABLE 3,54,myalgia,myalgia,symptom
+NCT03088540,40323717,PMC12051739,body,body,39,dermatomyositis,myositis,specific
+NCT03088540,41869512,PMC12999338,table,Table 3,13,arthralgia,arthralgia,symptom
+NCT03088540,41869512,PMC12999338,body,body,32,arthralgia,arthralgia,symptom
+NCT03138512,36774933,PMC10259621,table,Table 3:,11,arthralgia,arthralgia,symptom
+NCT03138512,39303200,PMC11709003,table,TABLE 2.,7,arthralgia,arthralgia,symptom
+NCT03138512,39303200,PMC11709003,table,TABLE 2.,16,myalgia,myalgia,symptom
+NCT03141177,33657295,PMC8436591,table,Table 3.,18,arthralgia,arthralgia,symptom
+NCT03141177,35688173,PMC10305087,table,Table 3:,24,arthralgia,arthralgia,symptom
+NCT03141177,36327527,PMC9750497,table,Table 3,23,myalgia,myalgia,symptom
+NCT03141177,36327527,PMC9750497,table,Table 3,27,arthralgia,arthralgia,symptom
+NCT03141177,40998092,PMC12522107,table,Table 3.,27,arthralgia,arthralgia,symptom
+NCT03189719,38607538,PMC11199245,table,Table 1,23,vasculitis,vasculitis,specific
+NCT03189719,38607538,PMC11199245,table,Table 1,28,vasculitis,vasculitis,specific
+NCT03189719,38607538,PMC11199245,body,body,28,vasculitis,vasculitis,specific
+NCT03189719,38815152,PMC11449114,body,body,8,dry mouth,dryness,symptom
+NCT03189719,42047965,PMC13319894,table,Table 3,23,vasculitis,vasculitis,specific
+NCT03189719,42047965,PMC13319894,table,Table 3,39,vasculitis,vasculitis,specific
+NCT03199885,40170372,PMC12127797,body,body,5,joint pain,arthralgia,symptom
+NCT03199885,40170372,PMC12127797,body,body,13,arthralgia,arthralgia,symptom
+NCT03199885,40170372,PMC12127797,body,body,13,joint pain,arthralgia,symptom
+NCT03221426,42976418,PMC13756502,table,Table 2,35,myositis,myositis,specific
+NCT03221426,42976418,PMC13756502,table,Table 2,42,vasculitis,vasculitis,specific
+NCT03358472,39054467,PMC11270762,table,Table 4,29,arthralgia,arthralgia,symptom
+NCT03358472,39054467,PMC11270762,body,body,26,arthralgia,arthralgia,symptom
+NCT03390504,39017806,PMC11420312,table,Table 3,7,dry mouth,dryness,symptom
+NCT03390504,39017806,PMC11420312,body,body,9,dry mouth,dryness,symptom
+NCT03390504,39017806,PMC11420312,body,body,9,dry eye,dryness,symptom
+NCT03390504,39017806,PMC11420312,body,body,38,dry mouth,dryness,symptom
+NCT03390504,42584173,PMC13575886,table,Table 1.,4,dry mouth,dryness,symptom
+NCT03390504,42584173,PMC13575886,body,body,12,dry eye,dryness,symptom
+NCT03390504,42584173,PMC13575886,body,body,14,dry mouth,dryness,symptom
+NCT03409614,36008722,PMC9671806,table,Table 3,12,arthralgia,arthralgia,symptom
+NCT03409614,41869512,PMC12999338,table,Table 3,13,arthralgia,arthralgia,symptom
+NCT03409614,41869512,PMC12999338,body,body,32,arthralgia,arthralgia,symptom
+NCT03470922,34986285,PMC9844513,table,Table 2.,17,arthralgia,arthralgia,symptom
+NCT03470922,39671533,PMC12054981,table,TABLE 1.,11,arthralgia,arthralgia,symptom
+NCT03470922,39671533,PMC12054981,table,TABLE 1.,17,myalgia,myalgia,symptom
+NCT03515837,39173098,PMC11608596,table,TABLE 3.,30,myositis,myositis,specific
+NCT03517449,35045221,PMC11651366,table,Table 3.,11,arthralgia,arthralgia,symptom
+NCT03517449,35045221,PMC11651366,body,body,24,arthralgia,arthralgia,symptom
+NCT03517449,38302725,PMC10948985,table,Table 3,24,arthralgia,arthralgia,symptom
+NCT03615326,41033280,PMC12514504,body,body,3,dry mouth,dryness,symptom
+NCT03635567,40590325,PMC12226315,table,Table 3,12,arthralgia,arthralgia,symptom
+NCT03635567,40590325,PMC12226315,table,Table 3,27,vasculitis,vasculitis,specific
+NCT03635567,40590325,PMC12226315,table,Table 3,30,myositis,myositis,specific
+NCT03635983,37651676,PMC10602507,body,body,28,myositis,myositis,specific
+NCT03635983,37651676,PMC10602507,body,body,32,arthralgia,arthralgia,symptom
+NCT03703297,40976711,PMC12580863,table,TABLE 4,18,arthralgia,arthralgia,symptom
+NCT03726879,42785163,PMC13634523,table,Table 1,13,arthralgia,arthralgia,symptom
+NCT03726879,42785163,PMC13634523,body,body,24,arthralgia,arthralgia,symptom
+NCT03875092,34661177,PMC8503629,table,Table 3,16,arthralgia,arthralgia,symptom
+NCT03875092,34661177,PMC8503629,table,Table 3,28,myositis,myositis,specific
+NCT03875092,43214368,PMC13882980,table,Table 3,19,arthralgia,arthralgia,symptom
+NCT03875092,43214368,PMC13882980,table,Table 3,31,myositis,myositis,specific
+NCT03875235,40622010,PMC12230790,body,body,8,polymyositis,myositis,specific
+NCT03884101,39591551,PMC11936476,table,TABLE 2.,19,arthralgia,arthralgia,symptom
+NCT03907488,39413375,PMC11488644,table,Table 2:,25,arthralgia,arthralgia,symptom
+NCT03907488,39413375,PMC11488644,table,Table 2:,28,myalgia,myalgia,symptom
+NCT03907488,39413375,PMC11488644,body,body,14,arthralgia,arthralgia,symptom
+NCT03914612,36972022,PMC10351614,table,Table 2.,14,arthralgia,arthralgia,symptom
+NCT03914612,36972022,PMC10351614,table,Table 2.,16,myalgia,myalgia,symptom
+NCT03914612,36972022,PMC10351614,table,Table 3.,13,myositis,myositis,specific
+NCT03914612,40044930,PMC12851417,table,Table 2.,15,arthralgia,arthralgia,symptom
+NCT03914612,40044930,PMC12851417,table,Table 2.,23,myalgia,myalgia,symptom
+NCT03914612,40044930,PMC12851417,table,Table 2.,32,myositis,myositis,specific
+NCT03914612,40044930,PMC12851417,table,Table 2.,40,vasculitis,vasculitis,specific
+NCT03914612,40044930,PMC12851417,table,Table 2.,45,sarcoidosis,sarcoid,specific
+NCT03924869,42950173,PMC13819861,table,Table 2.,19,arthralgia,arthralgia,symptom
+NCT03937219,37163623,PMC10257898,table,Table 3.,18,arthralgia,arthralgia,symptom
+NCT03950674,32914866,PMC7692929,table,Table 4,17,myositis,myositis,specific
+NCT04099251,37845511,PMC10667090,table,Table 2,12,arthralgia,arthralgia,symptom
+NCT04099251,37845511,PMC10667090,table,Table 2,15,dry mouth,dryness,symptom
+NCT04099251,37845511,PMC10667090,table,Table 2,20,myalgia,myalgia,symptom
+NCT04099251,37845511,PMC10667090,body,body,24,myositis,myositis,specific
+NCT04128696,31847708,PMC6973335,table,Table 3.,6,systemic lupus erythematosus,connective_tissue,specific
+NCT04128696,31847708,PMC6973335,table,Table 3.,16,rheumatoid arthritis,arthritis,specific
+NCT04128696,31847708,PMC6973335,table,Table 3.,21,ankylosing spondylitis,arthritis,specific
+NCT04128696,31847708,PMC6973335,table,Table 3.,21,psoriatic arthritis,arthritis,specific
+NCT04128696,31847708,PMC6973335,table,Table 3.,27,rheumatoid arthritis,arthritis,specific
+NCT04128696,31847708,PMC6973335,table,Table 3.,35,rheumatoid arthritis,arthritis,specific
+NCT04128696,31847708,PMC6973335,body,body,16,psoriatic arthritis,arthritis,specific
+NCT04128696,31847708,PMC6973335,body,body,27,psoriatic arthritis,arthritis,specific
+NCT04128696,31847708,PMC6973335,body,body,27,ankylosing spondylitis,arthritis,specific
+NCT04128696,31847708,PMC6973335,body,body,84,systemic lupus erythematosus,connective_tissue,specific
+NCT04128696,41427951,PMC13012248,table,Table 3.,18,arthralgia,arthralgia,symptom
+NCT04194944,37870973,PMC10698285,table,Table 3.,9,dry mouth,dryness,symptom
+NCT04194944,37870973,PMC10698285,body,body,18,dry mouth,dryness,symptom
+NCT04221945,39164924,PMC11453679,body,body,21,dry eye,dryness,symptom
+NCT04223856,39230571,PMC11530298,footnote,Table 4:,0,dry eye,dryness,symptom
+NCT04269200,40590327,PMC12226317,table,Table 2,9,arthralgia,arthralgia,symptom
+NCT04334759,35078853,PMC8796233,body,body,10,myositis,myositis,specific
+NCT04334759,35078853,PMC8796233,body,body,10,polymyositis,myositis,specific
+NCT04776148,38833658,PMC11328923,table,TABLE 2.,23,arthralgia,arthralgia,symptom
+NCT04776148,38833658,PMC11328923,table,TABLE 2.,35,myositis,myositis,specific
+NCT04949256,38695479,PMC11572187,table,Table 1.,1,vasculitis,vasculitis,specific
+NCT05002569,41109920,PMC12705465,table,Table 2,12,arthralgia,arthralgia,symptom
+NCT05002569,41109920,PMC12705465,table,Table 2,16,dry mouth,dryness,symptom
+NCT05002569,41109920,PMC12705465,table,Table 2,20,myalgia,myalgia,symptom
+NCT05002569,41109920,PMC12705465,footnote,Table 2,0,immune-mediated myositis,myositis,specific
+NCT05002569,41109920,PMC12705465,body,body,10,arthralgia,arthralgia,symptom
+NCT05002569,41109920,PMC12705465,body,body,10,immune-mediated myositis,myositis,specific
+NCT05111626,38308771,PMC11016503,table,Table 3,27,dry eye,dryness,symptom
+NCT05111626,38308771,PMC11016503,table,Table 4,11,dry eye,dryness,symptom

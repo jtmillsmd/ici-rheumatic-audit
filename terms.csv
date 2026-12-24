@@ -1,0 +1,75 @@
+term,family,scope
+immune-mediated arthritis,arthritis,specific
+autoimmune arthritis,arthritis,specific
+rheumatoid arthritis,arthritis,specific
+seronegative arthritis,arthritis,specific
+psoriatic arthritis,arthritis,specific
+axial spondyloarthritis,arthritis,specific
+ankylosing spondylitis,arthritis,specific
+psoriatic arthropathy,arthritis,specific
+inflammatory arthritis,arthritis,specific
+reactive arthritis,arthritis,specific
+myositis,myositis,specific
+immune-mediated myositis,myositis,specific
+polymyositis,myositis,specific
+dermatomyositis,myositis,specific
+autoimmune myositis,myositis,specific
+necrotising myositis,myositis,specific
+necrotizing myositis,myositis,specific
+orbital myositis,myositis,specific
+myositis-like syndrome,myositis,specific
+immune-mediated necrotising myopathy,myositis,specific
+polymyalgia rheumatica,pmr,specific
+vasculitis,vasculitis,specific
+giant cell arteritis,vasculitis,specific
+arteritis,vasculitis,specific
+cutaneous vasculitis,vasculitis,specific
+urticarial vasculitis,vasculitis,specific
+ocular vasculitis,vasculitis,specific
+leukocytoclastic vasculitis,vasculitis,specific
+nodular vasculitis,vasculitis,specific
+central nervous system vasculitis,vasculitis,specific
+hypersensitivity vasculitis,vasculitis,specific
+aortitis,vasculitis,specific
+eosinophilic granulomatosis with polyangiitis,vasculitis,specific
+granulomatosis with polyangiitis,vasculitis,specific
+henoch-schonlein purpura,vasculitis,specific
+henoch-schonlein purpura nephritis,vasculitis,specific
+microscopic polyangiitis,vasculitis,specific
+temporal arteritis,vasculitis,specific
+sjogren's syndrome,sjogren,specific
+sjögren's syndrome,sjogren,specific
+sicca syndrome,sjogren,specific
+sjogren syndrome,sjogren,specific
+systemic lupus erythematosus,connective_tissue,specific
+subacute cutaneous lupus erythematosus,connective_tissue,specific
+scleroderma,connective_tissue,specific
+systemic sclerosis,connective_tissue,specific
+eosinophilic fasciitis,connective_tissue,specific
+sarcoidosis,sarcoid,specific
+sarcoidosis of lymph node,sarcoid,specific
+pulmonary sarcoidosis,sarcoid,specific
+neurosarcoidosis,sarcoid,specific
+sarcoid-like reaction,sarcoid,specific
+arthritis,arthritis_unspecified,broad
+polyarthritis,arthritis_unspecified,broad
+oligoarthritis,arthritis_unspecified,broad
+synovitis,arthritis_unspecified,broad
+tenosynovitis,arthritis_unspecified,broad
+periarthritis,arthritis_unspecified,broad
+spondylitis,arthritis_unspecified,broad
+spondyloarthropathy,arthritis_unspecified,broad
+sacroiliitis,arthritis_unspecified,broad
+arthralgia,arthralgia,symptom
+joint pain,arthralgia,symptom
+myalgia,myalgia,symptom
+myalgia intercostal,myalgia,symptom
+joint swelling,other_joint,symptom
+joint stiffness,other_joint,symptom
+joint effusion,other_joint,symptom
+dry eye,dryness,symptom
+dry mouth,dryness,symptom
+myopathy,other_muscle,broad
+toxic myopathy,other_muscle,broad
+fasciitis,other_muscle,broad
+raynaud's phenomenon,raynaud,broad

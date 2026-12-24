@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+ct/
+xml/
+cache/
+supplement_cache/
+local_*
+supplement_mentions.csv
+*.log
+*.zip

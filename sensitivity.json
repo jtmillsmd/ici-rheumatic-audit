@@ -1,0 +1,53 @@
+{
+  "exact_also_without_joint_fatality": {
+    "in_either": 12,
+    "in_main": 8,
+    "myositis_in_either": 8,
+    "myositis_in_either_screened": 2,
+    "myositis_registry": 46,
+    "myositis_registry_screened": 18,
+    "registry_families": 94,
+    "supplement_added": 4
+  },
+  "exact_labels": {
+    "in_either": 14,
+    "in_main": 10,
+    "myositis_in_either": 10,
+    "myositis_in_either_screened": 4,
+    "myositis_registry": 46,
+    "myositis_registry_screened": 18,
+    "registry_families": 94,
+    "supplement_added": 4
+  },
+  "exact_without_composites_or_zeros": {
+    "in_either": 13,
+    "in_main": 9,
+    "myositis_in_either": 9,
+    "myositis_in_either_screened": 3,
+    "myositis_registry": 46,
+    "myositis_registry_screened": 18,
+    "registry_families": 94,
+    "supplement_added": 4
+  },
+  "matched_trials": 92,
+  "pmr": {
+    "overlap": 0,
+    "publication": 2,
+    "registry": 7
+  },
+  "primary": {
+    "in_either": 14,
+    "in_main": 10,
+    "myositis_in_either": 10,
+    "myositis_in_either_screened": 4,
+    "myositis_registry": 46,
+    "myositis_registry_screened": 18,
+    "registry_families": 94,
+    "supplement_added": 4
+  },
+  "reports": 116,
+  "screened_trials": 42,
+  "verified_evidence_rows": 377,
+  "verified_summary_fields": 25,
+  "verified_visibility_rows": 51
+}

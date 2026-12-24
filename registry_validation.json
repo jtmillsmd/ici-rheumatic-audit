@@ -1,0 +1,102 @@
+{
+  "checked": "sources and CSVs",
+  "counts": {
+    "dictionary_terms": 74,
+    "event_groups": 842,
+    "group_statistics": 220940,
+    "matched_otherEvents": 699,
+    "matched_seriousEvents": 670,
+    "matched_statistics": 4170,
+    "mixed_phase": 13,
+    "otherEvents": 21053,
+    "seriousEvents": 50580,
+    "trials": 294,
+    "trials_with_matches": 285,
+    "trials_with_specific_matches": 163
+  },
+  "flags": {
+    "absent_seriousEvents": 3,
+    "all_denominator_differs_from_group": 186,
+    "all_missing_affected": 2594,
+    "all_missing_affected_positive_denominator": 177,
+    "all_zero_at_risk": 2819,
+    "matched_extra_listings_otherEvents": 2,
+    "matched_extra_listings_seriousEvents": 4,
+    "matched_missing_affected": 53,
+    "matched_missing_affected_positive_denominator": 9,
+    "matched_zero_at_risk": 49,
+    "trials_with_repeated_labels_otherEvents": 4,
+    "trials_with_repeated_labels_seriousEvents": 4
+  },
+  "threshold_check": {
+    "listings": [
+      {
+        "event_index": 108,
+        "groups_at_or_above_5pct": [
+          {
+            "affected": 1,
+            "group_id": "EG000",
+            "n": 10
+          }
+        ],
+        "groups_missing_n": 0,
+        "groups_positive_n": 5,
+        "groups_zero_n": 5,
+        "missing_affected": 5,
+        "nct": "NCT03631199",
+        "term": "Sjogren's syndrome"
+      },
+      {
+        "event_index": 104,
+        "groups_at_or_above_5pct": [
+          {
+            "affected": 1,
+            "group_id": "EG000",
+            "n": 13
+          }
+        ],
+        "groups_missing_n": 0,
+        "groups_positive_n": 6,
+        "groups_zero_n": 0,
+        "missing_affected": 0,
+        "nct": "NCT03829319",
+        "term": "Myositis"
+      },
+      {
+        "event_index": 68,
+        "groups_at_or_above_5pct": [
+          {
+            "affected": 1,
+            "group_id": "EG002",
+            "n": 10
+          }
+        ],
+        "groups_missing_n": 0,
+        "groups_positive_n": 3,
+        "groups_zero_n": 0,
+        "missing_affected": 0,
+        "nct": "NCT04003636",
+        "term": "Vasculitis"
+      },
+      {
+        "event_index": 105,
+        "groups_at_or_above_5pct": [
+          {
+            "affected": 1,
+            "group_id": "EG001",
+            "n": 9
+          }
+        ],
+        "groups_missing_n": 0,
+        "groups_positive_n": 3,
+        "groups_zero_n": 0,
+        "missing_affected": 0,
+        "nct": "NCT04340193",
+        "term": "Psoriatic arthropathy"
+      }
+    ],
+    "threshold_pct": 5,
+    "trials": 277,
+    "trials_listing_specific_other": 4
+  }
+}

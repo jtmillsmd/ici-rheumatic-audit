@@ -1,0 +1,353 @@
+nct,pmid,decision,reason
+NCT00094653,20525992,include,"Primary three-arm melanoma comparison. Table 3 safety n=380 ipilimumab plus gp100, 131 ipilimumab, 132 gp100."
+NCT00094653,22694829,exclude,Secondary health-related quality-of-life outcomes during induction.
+NCT00094653,25214238,exclude,Secondary patient utility estimates by disease progression and time to death.
+NCT00094653,26700304,exclude,Modelled UK survival extrapolated from the trial.
+NCT00861614,24831977,include,"CA184-043 primary survival report. Table 3 safety n=393 ipilimumab, 396 placebo."
+NCT01274338,36029412,exclude,E1609 secondary patient-reported tolerability and quality-of-life analysis.
+NCT01515189,32503946,include,"Five-year randomized dose comparison. Table 1 safety n=364 at 10 mg/kg, 362 at 3 mg/kg."
+NCT01642004,26028407,include,"CheckMate 017 primary comparison. Table 3 safety n=131 nivolumab, 129 docetaxel."
+NCT01642004,30215677,exclude,Pooled pharmacokinetics and safety after switching nivolumab doses across trials.
+NCT01642004,33449799,exclude,Five-year analysis pools CheckMate 017 and 057 for safety.
+NCT01642004,36897427,exclude,Economic model combining multiple CheckMate trials.
+NCT01668784,26406148,include,"CheckMate 025 primary comparison. Table 2 safety n=406 nivolumab, 397 everolimus."
+NCT01668784,27283863,exclude,Secondary health-related quality-of-life analysis of CheckMate 025.
+NCT01668784,30215677,exclude,Pooled pharmacokinetics and safety after switching nivolumab doses across trials.
+NCT01668784,31272883,exclude,Secondary quality-adjusted survival analysis of CheckMate 025.
+NCT01668784,31829287,exclude,Secondary pharmacokinetic modelling and cytokine selection combining CheckMate 009 and 025.
+NCT01668784,32673417,include,"CheckMate 025 long-term randomized follow-up with treatment-related adverse events, n=406 nivolumab and 397 everolimus."
+NCT01673867,26412456,include,"CheckMate 057 prespecified interim survival report. Table 3 safety n=287 nivolumab, 268 docetaxel."
+NCT01673867,30215677,exclude,Pooled pharmacokinetics and safety after switching nivolumab doses across trials.
+NCT01673867,33449799,exclude,Five-year analysis pools CheckMate 017 and 057 for safety.
+NCT01673867,36897427,exclude,Economic model combining multiple CheckMate trials.
+NCT01721772,30215677,exclude,Pooled pharmacokinetics and safety after switching nivolumab doses across trials.
+NCT01844505,26027431,include,"CheckMate 067 primary progression-free survival report. Table 3 safety n=313 nivolumab, 313 combination, 311 ipilimumab."
+NCT01844505,28651159,exclude,Secondary health-related quality-of-life analysis of CheckMate 067.
+NCT01844505,28889792,include,"CheckMate 067 primary overall survival report. Table 2 safety n=313 combination, 313 nivolumab, 311 ipilimumab."
+NCT01844505,34799400,exclude,CheckMate 067 secondary treatment-free survival and time with toxicity analysis.
+NCT01844505,34855329,exclude,Pooled CheckMate 067 and 069 treatment-free survival analysis.
+NCT01844505,36006606,exclude,US cost-utility model based on CheckMate 067 survival data.
+NCT01844505,39282897,include,CheckMate 067 ten-year randomized follow-up with safety results in supplement Tables S12-S14.
+NCT01866319,30202085,exclude,"Post hoc mucosal melanoma subgroup pooled across KEYNOTE-001, 002 and 006."
+NCT01866319,34571336,exclude,Secondary outcomes by initial response to pembrolizumab across KEYNOTE-001 and 006.
+NCT02008227,27979383,include,"OAK primary survival analysis. Table 3 covers the full treated cohort, n=609 atezolizumab, 578 docetaxel."
+NCT02008227,28761384,exclude,Narrative review citing OAK and other trials.
+NCT02008227,31542806,exclude,Pooled pharmacokinetic model of alternative atezolizumab doses.
+NCT02008227,33241650,exclude,Retrospective pooled exposure-response analysis across seven trials.
+NCT02008227,33737340,exclude,Retrospective OAK analysis of fast progression without overall safety reporting.
+NCT02008227,37004206,exclude,OAK secondary biomarker analysis of C-reactive protein kinetics.
+NCT02017717,32437507,include,"CheckMate 143 randomized phase 3 cohort 2 report. Table 2 safety n=182 nivolumab, 165 bevacizumab."
+NCT02017717,35402913,exclude,CheckMate 143 phase 1 cohorts 1c and 1d in newly diagnosed disease. The randomized recurrent glioblastoma comparison is absent.
+NCT02041533,28636851,include,"CheckMate 026 primary comparison. Table 3 safety n=267 nivolumab, 263 chemotherapy."
+NCT02041533,41065506,exclude,CheckMate 026 exploratory LRP1B biomarker analysis.
+NCT02105636,27718784,include,"CheckMate 141 primary survival analysis. Table 3 safety n=236 nivolumab, 111 standard therapy."
+NCT02105636,28651929,exclude,Secondary health-related quality-of-life analysis of CheckMate 141.
+NCT02105636,29884413,include,"CheckMate 141 two-year update includes overall efficacy. Table 3 safety n=236 nivolumab, 111 investigator choice."
+NCT02105636,30944020,exclude,Narrative comparison of CheckMate 141 and KEYNOTE-040.
+NCT02105636,30972702,exclude,Secondary quality-adjusted survival analysis of CheckMate 141.
+NCT02105636,31246283,exclude,CheckMate 141 nivolumab subgroup treated beyond progression.
+NCT02105636,31422216,exclude,Secondary CheckMate 141 analysis stratified by age.
+NCT02105636,32583557,exclude,Asian subgroup of CheckMate 141 only.
+NCT02125461,31622733,exclude,PACIFIC three-year survival update explicitly states safety data were not collected at this cutoff.
+NCT02125461,34484473,exclude,PACIFIC survival modelling for subsequent immunotherapy without updated safety results.
+NCT02125461,35247871,exclude,Post hoc PACIFIC analysis by stage IIIA-N2 status.
+NCT02142738,32926507,exclude,Retracted article flagged in the NLM metadata. Also a subset report.
+NCT02142738,33872070,include,"KEYNOTE-024 five-year efficacy and safety update. Disposition implies n=154 pembrolizumab, 150 chemotherapy after one untreated control."
+NCT02142738,34543477,exclude,KEYNOTE-024 Japanese subgroup only.
+NCT02220894,31610828,exclude,Cost-utility model based on prior trial results.
+NCT02220894,33231285,exclude,Chinese subset of global KEYNOTE-042 combined with extension NCT03850444.
+NCT02220894,36306479,include,Global KEYNOTE-042 five-year update reports adverse event rates in both as-treated groups and exposure-adjusted rates in Table 3.
+NCT02220894,41474069,exclude,KEYNOTE-042 China pools the global Chinese subgroup with NCT03850444. Combined safety n=128 and 125.
+NCT02224781,36166727,include,DREAMseq primary randomized sequencing study. Table 4 reports toxicity separately by first-line and crossover arm.
+NCT02231749,29562145,include,"CheckMate 214 primary report. Table 3 safety n=547 nivolumab plus ipilimumab, 535 sunitinib."
+NCT02231749,30658932,exclude,Secondary patient-reported outcomes from CheckMate 214.
+NCT02231749,31427204,include,"CheckMate 214 extended efficacy and safety update, n=547 nivolumab plus ipilimumab, 535 sunitinib."
+NCT02231749,31633185,exclude,CheckMate 214 Japanese subgroup only.
+NCT02231749,32661118,include,"CheckMate 214 overall 42-month report. Safety n=547 nivolumab plus ipilimumab, 535 sunitinib."
+NCT02231749,33246931,include,"CheckMate 214 four-year update. Safety n=547 nivolumab plus ipilimumab, 535 sunitinib."
+NCT02231749,34750035,exclude,CheckMate 214 subgroup without nephrectomy and with an evaluable primary tumor.
+NCT02231749,35383908,include,"CheckMate 214 five-year update includes overall efficacy and safety alongside conditional survival, n=547 nivolumab plus ipilimumab, 535 sunitinib."
+NCT02231749,36549781,exclude,CheckMate 214 sarcomatoid subgroup only.
+NCT02231749,38280218,exclude,Secondary analysis of the relationship between quality of life and survival.
+NCT02231749,39060019,exclude,Secondary partitioned survival analysis estimates time with toxicity rather than overall safety incidence.
+NCT02231749,39098455,include,"CheckMate 214 eight-year efficacy and safety update. Table 2 n=547 nivolumab plus ipilimumab, 535 sunitinib."
+NCT02252042,30944020,exclude,Narrative comparison of CheckMate 141 and KEYNOTE-040.
+NCT02252042,33371020,exclude,Economic evaluation modelling treatment costs and effectiveness in China.
+NCT02256436,28212060,include,"KEYNOTE-045 primary trial comparison. Table 2 safety n=266 pembrolizumab, 255 chemotherapy."
+NCT02256436,31050707,include,"KEYNOTE-045 extended survival and safety update, n=266 pembrolizumab, 255 chemotherapy."
+NCT02256436,31729625,exclude,KEYNOTE-045 Japanese subgroup only.
+NCT02302807,31542806,exclude,Pooled pharmacokinetic model of alternative atezolizumab doses.
+NCT02302807,33241650,exclude,Retrospective pooled exposure-response analysis across seven trials.
+NCT02358031,36264378,exclude,KEYNOTE-048 Japanese subgroup only.
+NCT02358031,39382718,exclude,Five-year follow-up of the KEYNOTE-048 Japanese subgroup only.
+NCT02358031,41089838,exclude,Network meta-analysis and economic modelling using KEYNOTE-048 and two other trials.
+NCT02362594,31895407,exclude,"Secondary immune toxicity and recurrence association using previously reported incidence, n=509 pembrolizumab, 502 placebo."
+NCT02362594,32418051,exclude,Economic evaluation of adjuvant melanoma treatment strategies.
+NCT02362594,32946353,include,"KEYNOTE-054 recurrence-free survival and safety update, n=509 pembrolizumab, 502 placebo."
+NCT02366143,36795388,exclude,"Pooled IMpower130, 132 and 150 immune toxicity and efficacy analysis."
+NCT02366143,39127745,exclude,IMpower150 secondary circulating tumor DNA analysis.
+NCT02366143,40379995,exclude,Methods identify IMpower151 as NCT04194203. IMpower150 is background despite a conflicting abstract registration line.
+NCT02367781,36795388,exclude,"Pooled IMpower130, 132 and 150 immune toxicity and efficacy analysis."
+NCT02370498,34363528,exclude,Secondary KEYNOTE-061 health-related quality-of-life analysis.
+NCT02370498,34468869,include,"KEYNOTE-061 two-year update. Despite the biomarker focus, Table 3 covers all treated patients, n=294 pembrolizumab, 276 paclitaxel."
+NCT02370498,37037952,exclude,"Japanese pembrolizumab subgroup across KEYNOTE-059, 061 and 062."
+NCT02370498,37399357,exclude,Exploratory biomarker analysis of gene expression and outcomes in KEYNOTE-061.
+NCT02388906,34452930,uncertain,CheckMate 238 dedicated 100-day safety update with nivolumab n=452 and ipilimumab in supplement Tables A7-A11. Efficacy limited to toxicity associations.
+NCT02388906,39378385,exclude,Secondary cure modelling using CheckMate 238 and EORTC 18071.
+NCT02395172,35771392,exclude,Patient-reported outcome instrument validation using JAVELIN Lung 200 data.
+NCT02409342,39532375,exclude,"IPSOS economic model referencing IMpower110, without original IMpower110 outcomes."
+NCT02420821,32127394,exclude,Secondary patient-reported outcomes from IMmotion151.
+NCT02425891,31542806,exclude,IMpassion130 data used to validate an atezolizumab dosing model.
+NCT02450331,33721560,include,"IMvigor010 primary comparison. Safety n=390 atezolizumab, 397 observation. Both arms have all-cause safety results."
+NCT02450331,37601688,exclude,Secondary circulating tumor DNA assay analysis in resected urothelial cancer.
+NCT02453282,32271377,include,"MYSTIC comparative trial report. Table 2 safety n=369 durvalumab, 371 combination, 352 chemotherapy."
+NCT02477826,29658845,include,"CheckMate 227 Part 1 coprimary endpoint plus overall randomized results. Table 3 safety n=576 combination, 391 nivolumab, 570 chemotherapy by counts and percentages despite XML letter O."
+NCT02477826,36223558,include,CheckMate 227 Part 1 five-year update across PD-L1 strata with safety in supplement and comparative adverse event discontinuations.
+NCT02477826,37548831,exclude,CheckMate 227 Part 1 Japanese subgroup only.
+NCT02477826,42579028,exclude,Pooled Japanese PD-L1-negative subgroups of CheckMate 227 and 9LA.
+NCT02486718,41416818,exclude,IMpower010 Japanese subgroup only.
+NCT02494583,36533429,exclude,KEYNOTE-062 Asian subgroup only.
+NCT02494583,37037952,exclude,"Japanese pembrolizumab subgroup across KEYNOTE-059, 061 and 062."
+NCT02538666,33683919,include,"CheckMate 451 main randomized comparison with treated groups of 278, 279 and 273."
+NCT02538666,35383114,exclude,Secondary hyperprogression analysis across two trials.
+NCT02551159,38430375,exclude,Exploratory biomarker subgroups from KESTREL.
+NCT02555657,41038856,exclude,Exploratory tumor and immune biomarker associations in metastatic triple-negative breast cancer.
+NCT02563002,35427471,include,KEYNOTE-177 final randomized comparison with safety groups of 153 and 143.
+NCT02563002,36369901,exclude,KEYNOTE-177 Asian subgroup only.
+NCT02576509,35101942,exclude,Immune profiling and prediction study citing two trial identifiers.
+NCT02576509,42762856,exclude,Exploratory CheckMate 459 biomarker analysis.
+NCT02578680,32914866,exclude,"Pooled PD-L1-negative subgroup from KEYNOTE-021, 189 and 407."
+NCT02578680,36809080,include,KEYNOTE-189 five-year update with adverse events reported for both groups.
+NCT02580058,37665777,exclude,Secondary cardiac analysis limited to ejection fraction and cardiac events.
+NCT02603432,34973108,exclude,JAVELIN Bladder 100 Japanese subgroup only.
+NCT02603432,37071838,include,JAVELIN Bladder 100 updated survival comparison with safety reported for 344 avelumab recipients.
+NCT02603432,38728337,exclude,French economic model using JAVELIN Bladder 100 inputs.
+NCT02603432,40723216,exclude,Secondary JAVELIN Bladder 100 epigenetic and immunophenotype analysis.
+NCT02611960,41631899,exclude,Secondary KEYNOTE-122 analysis of plasma Epstein-Barr virus DNA.
+NCT02613507,36897427,exclude,Economic analysis drawing on multiple CheckMate trials.
+NCT02617589,35419607,include,Main randomized glioblastoma comparison with safety groups of 278 and 275.
+NCT02625610,33197226,include,JAVELIN Gastric 100 randomized maintenance results with safety groups of 243 and 238.
+NCT02625623,30052729,include,JAVELIN Gastric 300 primary comparison with safety groups of 184 and 177.
+NCT02632409,34077643,include,CheckMate 274 primary results with 351 and 348 treated participants.
+NCT02632409,35288066,exclude,CheckMate 274 secondary quality-of-life analysis.
+NCT02632409,39393026,include,"CheckMate 274 updated overall outcomes with safety in all treated participants, 351 and 348."
+NCT02632409,40167779,exclude,French economic model of adjuvant nivolumab.
+NCT02657434,36052772,exclude,IMpower132 restricted to the China cohort.
+NCT02657434,36795388,exclude,Pooled irAE analysis of three IMpower trials.
+NCT02667587,35511454,include,Main randomized glioblastoma comparison with safety groups of 355 and 354.
+NCT02684006,30779531,include,JAVELIN Renal 101 primary comparison with safety groups of 434 and 439.
+NCT02684006,32895571,exclude,Baseline tumor biomarker analyses from JAVELIN Renal 101.
+NCT02684006,33901870,exclude,Post hoc sarcomatoid histology subset only.
+NCT02684006,34789480,exclude,JAVELIN Renal 101 secondary neutrophil-to-lymphocyte ratio analysis.
+NCT02684006,37104931,include,JAVELIN Renal 101 third interim update reports overall outcomes and safety in 434 and 439 alongside risk subgroups.
+NCT02684006,39706335,include,JAVELIN Renal 101 final randomized comparison with safety groups of 434 and 439.
+NCT02684006,41912436,exclude,JAVELIN Renal 101 secondary cardiac biomarker surveillance analysis.
+NCT02702401,34616489,exclude,Post hoc comparison by ALBI grade in KEYNOTE-240.
+NCT02702401,40486134,exclude,Meta-analysis combining KEYNOTE-240 and 394.
+NCT02741570,36473143,include,CheckMate 651 final randomized results with 468 and 441 treated.
+NCT02763579,33439693,include,IMpower133 updated overall survival and safety alongside biomarker analyses.
+NCT02763579,38280181,exclude,Single patient case report.
+NCT02768558,27923550,exclude,RTOG 3505 protocol and design only.
+NCT02775435,32914866,exclude,"Pooled PD-L1-negative subgroup from KEYNOTE-021, 189 and 407."
+NCT02775435,34661177,exclude,"Combined Chinese patients from the global and extension studies, a subset of the global comparison."
+NCT02775435,36735893,include,KEYNOTE-407 five-year randomized comparison with safety groups of 278 and 280.
+NCT02775435,37183528,exclude,KEYNOTE-407 Japanese subgroup only.
+NCT02775435,43214368,exclude,KEYNOTE-407 China combines 15 global participants and 110 from NCT03875092. Combined safety n=65 and 60.
+NCT02785952,34264316,include,Lung-MAP S1400I randomized results with safety groups of 124 and 123.
+NCT02788279,35856081,exclude,IMblaze370 supplies historical controls for the separate MORPHEUS-CRC study.
+NCT02788279,37741832,exclude,Translational study using IMblaze370 biomarker data.
+NCT02811861,35489363,exclude,CLEAR secondary quality-of-life analysis.
+NCT02811861,38582713,exclude,CLEAR response characterization restricted to one treatment arm.
+NCT02811861,39739622,exclude,CLEAR post hoc metastasis subgroups.
+NCT02819518,39266535,exclude,KEYNOTE-355 Asian subgroup only.
+NCT02819518,42362563,exclude,KEYNOTE-355 secondary discontinuation and immune toxicity analysis. Table 2 covers n=562 and 281 but efficacy analyses focus on subsets.
+NCT02853331,29439857,exclude,Nonrandomized phase 1b study distinct from KEYNOTE-426.
+NCT02853331,34800178,exclude,KEYNOTE-426 Japanese subgroup only.
+NCT02853331,39815637,exclude,KEYNOTE-426 restricted to participants in Eastern Asia.
+NCT02853331,40750932,exclude,KEYNOTE-426 five-year efficacy and biomarker update lacks comparative safety results.
+NCT02864251,38252907,include,CheckMate 722 main chemotherapy comparison with 141 and 143 treated. Registry includes an additional group.
+NCT02872116,34102137,include,CheckMate 649 main chemotherapy comparison with safety groups of 782 and 767. Registry chemotherapy N is 806.
+NCT02872116,36121651,exclude,CheckMate 649 Chinese subgroup only.
+NCT02872116,37713657,exclude,CheckMate 649 secondary quality-of-life analysis.
+NCT02872116,40632415,exclude,Secondary CheckMate 649 quality-adjusted survival analysis.
+NCT02899299,37845696,exclude,Chinese cost-effectiveness model using CheckMate 743 data.
+NCT02905266,40614118,include,CheckMate 742 phase 3b trial reported separately from CheckMate 800. Table 3 primary safety n=53 fixed-ratio and 53 sequential.
+NCT02912559,41880612,include,ATOMIC randomized comparative outcomes. Table 2 safety n=346 atezolizumab plus mFOLFOX6 and 334 mFOLFOX6.
+NCT02951156,34687398,exclude,Randomized phase Ib only. Planned phase III never opened.
+NCT02998528,35403841,include,CheckMate 816 primary chemotherapy comparison with safety in 176 per group. Registry chemotherapy control includes 208.
+NCT02998528,37903504,exclude,Secondary pathologic response and survival association analysis.
+NCT02998528,38098261,exclude,CheckMate 816 Japanese subgroup only.
+NCT02998528,39778121,exclude,"CheckMate 816 exploratory comparison restricted to the concurrent ipilimumab cohort and controls, 111 and 104 treated."
+NCT03016312,35013615,include,IMbassador250 main randomized report with safety groups of 374 and 376.
+NCT03019588,34878659,include,KEYNOTE-063 was conducted in Asia and reports the whole trial with safety in 47 and 44.
+NCT03036098,37870949,include,CheckMate 901 randomized gemcitabine-cisplatin comparison with safety in 304 and 288. Registry has additional cohorts.
+NCT03036488,37966841,exclude,KEYNOTE-522 secondary analysis restricted to East and Southeast Asia.
+NCT03036488,37999854,exclude,Economic model based on KEYNOTE-522.
+NCT03036488,38913881,exclude,KEYNOTE-522 secondary quality-of-life analysis.
+NCT03036488,41297161,exclude,PROMENADE observational French cohort cites KEYNOTE-522 as background.
+NCT03036488,41536071,exclude,KEYNOTE-522 Japanese subgroup only.
+NCT03036488,42743832,exclude,KEYNOTE-522 Asian subgroup only.
+NCT03038100,33891472,include,IMagyn050 main randomized report with 1286 treated participants in the safety population.
+NCT03038100,36595569,exclude,Secondary IMagyn050 genomic biomarker analyses.
+NCT03040999,41122636,exclude,Secondary KEYNOTE-412 health-related quality-of-life analysis.
+NCT03043872,33826027,exclude,CASPIAN Japanese subgroup only.
+NCT03043872,40331625,exclude,Exploratory patient-reported symptoms analysis from CASPIAN.
+NCT03055013,38942046,include,PROSPER main comparison with toxicity table denominators of 366 and 387. Registry safety groups are 357 and 377.
+NCT03055013,41693026,exclude,PROSPER validation of the GRANT prognostic score.
+NCT03062358,40486134,exclude,Meta-analysis combining KEYNOTE-240 and 394.
+NCT03066778,37954964,exclude,Secondary KEYNOTE-604 health-related quality-of-life outcomes.
+NCT03088540,37082098,exclude,EMPOWER-Lung 1 secondary survival analysis adjusting for crossover.
+NCT03088540,40323717,exclude,EMPOWER-Lung 1 subgroup with brain metastases.
+NCT03088540,40991883,exclude,PD-L1 assay bridging study in EMPOWER-Lung 1.
+NCT03088540,41808570,exclude,Review of patient-reported outcomes in EMPOWER-Lung 1.
+NCT03088540,41869512,exclude,Locally advanced disease subgroup of EMPOWER-Lung 1 and 3.
+NCT03088540,41899521,exclude,Patient-reported outcome and survival associations in EMPOWER-Lung 1 and 3.
+NCT03117049,37641544,exclude,TASUKI-52 survival update explicitly reports no updated safety data.
+NCT03117049,41611341,include,"TASUKI-52 four-year update, comparative toxicity in Table S2. Safety n=273 nivolumab and 275 placebo."
+NCT03138512,36774933,include,CheckMate 914 part A primary randomized results with 404 and 407 treated. Registry combines parts.
+NCT03138512,39303200,include,"CheckMate 914 part B primary randomized results with safety groups of 408, 207 and 204. Registry combines parts."
+NCT03141177,33657295,include,CheckMate 9ER primary comparison with 320 treated in each group.
+NCT03141177,35032437,exclude,CheckMate 9ER secondary patient-reported outcomes analysis.
+NCT03141177,35688173,include,CheckMate 9ER long-term follow-up with safety in 320 per group.
+NCT03141177,36327527,exclude,Exploratory analysis of the discontinued 50-person triplet arm alone.
+NCT03141177,36625894,exclude,Secondary pharmacokinetic exposure-response analysis from CheckMate 9ER.
+NCT03141177,38642472,include,CheckMate 9ER extended efficacy and safety update with 320 treated per group.
+NCT03141177,40998092,include,CheckMate 9ER final efficacy and safety report. Table 3 n=320 nivolumab plus cabozantinib and 320 sunitinib.
+NCT03141177,41239083,exclude,Post hoc CheckMate 9ER survival model adjusting for subsequent therapy.
+NCT03141177,41617395,exclude,CheckMate 9ER secondary partitioned survival analysis of time with toxicity.
+NCT03141177,42605077,exclude,Post hoc symptomatic determinants of quality of life in CheckMate 9ER.
+NCT03142334,37589219,exclude,KEYNOTE-564 secondary patient-reported outcomes.
+NCT03143153,36401133,exclude,CheckMate 648 Japanese subgroup only.
+NCT03143153,38716626,include,"CheckMate 648 29-month update. Table 3 safety n=310 nivolumab plus chemotherapy, 322 nivolumab plus ipilimumab, 304 chemotherapy."
+NCT03164616,36327426,include,"POSEIDON main randomized results with safety groups of 330, 334 and 333."
+NCT03164616,42485106,exclude,TRIDENT machine-learning analysis of predictive biomarkers from POSEIDON.
+NCT03189719,35668304,exclude,KEYNOTE-590 Japanese subgroup only.
+NCT03189719,38607538,exclude,Extended follow-up limited to the KEYNOTE-590 Japanese subgroup.
+NCT03189719,38815152,exclude,KEYNOTE-590 secondary quality-of-life analysis.
+NCT03189719,41620988,exclude,Secondary KEYNOTE-590 quality-adjusted survival analysis.
+NCT03189719,42047965,exclude,KEYNOTE-590 Japanese subgroup only.
+NCT03191786,39532375,exclude,US economic model using IPSOS data.
+NCT03191786,41424028,exclude,IPSOS Asian subgroup only.
+NCT03197935,36123366,exclude,IMpassion031 secondary patient-reported outcomes.
+NCT03197935,40467898,include,IMpassion031 final randomized follow-up alongside biomarker results. Extended Data Table 3 safety n=164 atezolizumab and 167 placebo.
+NCT03199885,40170372,exclude,PRO-CTCAE monitoring feasibility substudy.
+NCT03215706,42579028,exclude,Pooled Japanese PD-L1-negative subgroups of CheckMate 227 and 9LA.
+NCT03221426,42976418,exclude,"KEYNOTE-585 complementary exploratory FLOT cohort only, safety n=99 and 103. Main cohort absent."
+NCT03257267,36251220,exclude,Pharmacokinetic and exposure-response modelling of cemiplimab.
+NCT03258554,39551064,include,NRG-HN004 main randomized phase II results from a phase II/III design with safety in 119 and 61.
+NCT03260894,39054430,include,KEYNOTE-679 randomized efficacy and safety results with safety groups of 64 and 63.
+NCT03298451,36477555,exclude,Tremelimumab exposure-response analysis drawing on Study 22 and HIMALAYA.
+NCT03298451,38805668,exclude,HIMALAYA secondary patient-reported outcomes.
+NCT03298451,40306910,exclude,US cost-effectiveness model using HIMALAYA.
+NCT03298451,42924082,exclude,HIMALAYA exploratory analysis by baseline cardiovascular and metabolic comorbidities.
+NCT03358472,39054467,include,"KEYNOTE-669 randomized efficacy and safety results with safety groups of 34, 19 and 34."
+NCT03361865,39054491,include,KEYNOTE-672 randomized comparison with safety in 43 and 49. Registry also lists a combined group.
+NCT03374488,39054485,include,KEYNOTE-698 randomized comparison with safety in 42 and 41. Registry also lists a combined group.
+NCT03390504,39017806,exclude,THOR Japanese subgroup of cohort 1 comparing erdafitinib with chemotherapy.
+NCT03390504,39267886,exclude,Matching-adjusted indirect comparison using THOR cohort 1.
+NCT03390504,42584173,exclude,FDA approval summary of erdafitinib based primarily on THOR cohort 1.
+NCT03409614,36008722,include,EMPOWER-Lung 3 part 2 randomized chemotherapy comparison with safety groups of 312 and 153. Registry has additional groups.
+NCT03409614,41869512,exclude,Locally advanced disease subgroup of EMPOWER-Lung 1 and 3.
+NCT03409614,41899521,exclude,Patient-reported outcome and survival associations in EMPOWER-Lung 1 and 3.
+NCT03414983,38485190,include,CheckMate 9X8 primary randomized phase II results from a phase II/III design with 123 and 62 treated.
+NCT03425643,37272513,include,KEYNOTE-671 primary randomized results with safety groups of 396 and 399.
+NCT03425643,39288781,include,KEYNOTE-671 overall survival update with safety groups of 396 and 399.
+NCT03425643,41875364,exclude,KEYNOTE-671 clinical stage II subgroup only.
+NCT03425643,42774586,exclude,KEYNOTE-671 Japanese subgroup only.
+NCT03434379,34189869,exclude,IMbrave150 secondary response analyses without overall safety results.
+NCT03434379,36254201,exclude,IMbrave150 biomarker analysis by IGF-1 scores.
+NCT03434379,36872921,exclude,IMbrave150 secondary hepatic safety and viral reactivation study. Table 3 covers n=329 and 156 without an overall randomized efficacy update.
+NCT03434379,37004046,exclude,Economic model of four treatment options using IMbrave150 and other trials.
+NCT03434379,40079683,exclude,IMbrave150 secondary hyperprogression analysis.
+NCT03434379,40891895,exclude,Secondary IMbrave150 treatment interruption and survival analysis.
+NCT03434379,42393592,exclude,Post hoc toxicity and survival associations across IMbrave150 and GO30140.
+NCT03445533,33707233,exclude,Reports ILLUMINATE-204 phase I/II. The target ILLUMINATE-301 trial is mentioned as ongoing.
+NCT03470922,34986285,include,RELATIVITY-047 primary randomized comparison with safety in 355 and 359.
+NCT03470922,39671533,include,RELATIVITY-047 three-year randomized update with safety in 355 and 359.
+NCT03470922,40940136,exclude,RELATIVITY-047 secondary treatment-free survival analysis.
+NCT03515837,39173098,include,KEYNOTE-789 randomized comparison with safety groups of 245 and 246.
+NCT03517449,35045221,include,KEYNOTE-775 primary randomized results with safety groups of 406 and 388.
+NCT03517449,37058687,include,KEYNOTE-775 updated randomized results with safety groups of 406 and 388.
+NCT03517449,37086595,exclude,KEYNOTE-775 secondary quality-of-life analysis.
+NCT03517449,38302725,exclude,KEYNOTE-775 East Asia subgroup only.
+NCT03517449,41714113,include,KEYNOTE-775 five-year randomized follow-up with comparative serious and treatment-related adverse events and safety Table S2.
+NCT03522246,34593565,exclude,ATHENA trial design and rationale only.
+NCT03522246,35658487,exclude,ATHENA-MONO reports rucaparib versus placebo alone and omits the nivolumab comparison.
+NCT03553836,38452313,include,KEYNOTE-716 final distant metastasis-free survival analysis with safety in 483 and 486.
+NCT03553836,38485189,exclude,KEYNOTE-716 post hoc histopathologic subgroups without overall safety results.
+NCT03553836,41701495,exclude,KEYNOTE-716 secondary analysis of subsequent skin cancers. Table 2 reports immune toxicity in n=483 and 486.
+NCT03615326,33167735,exclude,KEYNOTE-811 design report before efficacy and safety results.
+NCT03615326,34912120,include,KEYNOTE-811 first interim randomized comparison with safety in 217 and 216. Registry has larger safety groups.
+NCT03615326,41033280,exclude,KEYNOTE-811 secondary health-related quality-of-life analysis.
+NCT03635567,39325020,exclude,Japanese cemiplimab analysis mentions KEYNOTE-826 only as background.
+NCT03635567,40590325,exclude,KEYNOTE-826 East Asian subgroup only.
+NCT03635567,42720936,include,KEYNOTE-826 five-year update includes the entire randomized cohort. Table 2 safety n=307 pembrolizumab and 309 placebo.
+NCT03635983,37651676,include,PIVOT IO 001 main randomized report with 387 and 382 treated. Registry shows 388 and 382.
+NCT03675737,33975465,exclude,KEYNOTE-859 trial design only.
+NCT03675737,40025394,exclude,KEYNOTE-859 China subgroup only.
+NCT03703297,40976711,exclude,ADRIATIC Japanese subgroup only.
+NCT03703297,41267974,exclude,Chinese cost-effectiveness model based on ADRIATIC.
+NCT03706690,41354932,include,PACIFIC-5 randomized trial efficacy and safety. Table 3 n=271 durvalumab and 134 placebo.
+NCT03713593,40831891,exclude,LEAP-002 Japanese subgroup only.
+NCT03726879,35763704,include,IMpassion050 primary randomized report with safety results across neoadjuvant and adjuvant phases.
+NCT03726879,42785163,include,"IMpassion050 final trial-wide efficacy update. Table 1 safety is restricted to the adjuvant phase, n=217 per arm."
+NCT03732677,41678313,exclude,FDA regulatory approval summary of durvalumab in muscle-invasive bladder cancer.
+NCT03735121,33788415,exclude,"IMscin001 phase Ib dose finding only, before the randomized comparison."
+NCT03811002,41529214,include,NRG LU005 full randomized comparison. Table 3 as-treated safety n=257 without atezolizumab and 264 with atezolizumab.
+NCT03830866,32447296,exclude,CALLA protocol with enrollment ongoing.
+NCT03834506,40043230,include,KEYNOTE-921 main randomized comparison with 514 treated per group.
+NCT03834519,37290035,include,KEYLYNK-010 main randomized comparison with safety in 526 and 256.
+NCT03850444,33231285,uncertain,KEYNOTE-042 combined Chinese global and extension participants. Safety groups of 128 and 125 match the extension registry.
+NCT03850444,41474069,exclude,KEYNOTE-042 China pools extension participants with Chinese participants from NCT02220894. Combined safety n=128 and 125.
+NCT03867084,42996872,exclude,Narrative review of adjuvant hepatocellular carcinoma trials including KEYNOTE-937.
+NCT03875092,34661177,uncertain,KEYNOTE-407 combined Chinese global and extension participants. Safety groups of 65 and 60 match the extension registry.
+NCT03875092,43214368,exclude,KEYNOTE-407 China combines 110 extension participants and 15 from NCT02775435. Combined safety n=65 and 60.
+NCT03875235,40622010,exclude,"TOPAZ-1 secondary immune toxicity and survival association analysis, safety n=338 durvalumab and 342 placebo."
+NCT03875235,42424063,include,"TOPAZ-1 four-year update reports overall comparative survival and serious adverse events, n=338 durvalumab and 342 placebo."
+NCT03884101,34799418,exclude,LEAP-001 design and protocol before results.
+NCT03884101,39591551,include,LEAP-001 randomized comparison with safety groups of 420 and 411.
+NCT03907488,39413375,include,S1826 primary randomized comparison with safety table groups of 482 and 476. Registry shows 481 and 476.
+NCT03907488,42577949,exclude,S1826 subgroup of participants with HIV only.
+NCT03914612,36972022,include,NRG-GY018 primary analysis includes both cohorts with safety groups of 109 and 106 for dMMR and 276 and 274 for pMMR.
+NCT03914612,40044930,include,NRG-GY018 overall survival update with safety in 391 and 388. Registry has different cohort-specific denominators.
+NCT03924869,39298144,exclude,Printed identifier conflicts with treatment arms. LUSTRE compares radiotherapy schedules while KEYNOTE-867 compares pembrolizumab with placebo.
+NCT03924869,42950173,include,KEYNOTE-867 full randomized comparison. Table 2 safety n=226 pembrolizumab and 218 placebo with radiotherapy.
+NCT03937219,37163623,include,COSMIC-313 randomized primary results with safety groups of 426 and 424. Registry shows 426 and 423.
+NCT03950674,32914866,exclude,"Pooled PD-L1-negative subgroup from KEYNOTE-021, 189 and 407."
+NCT03950674,34036692,uncertain,KEYNOTE-189 combined Japanese global and extension participants. Safety groups of 25 and 15 match the extension registry.
+NCT04008030,42709325,exclude,Indirect comparison and cost-effectiveness modelling using CheckMate 8HW.
+NCT04025879,35858590,exclude,Approval commentary citing CheckMate 77T as ongoing.
+NCT04025879,41431434,exclude,CheckMate 77T Japanese subgroup only.
+NCT04025879,41507539,exclude,CheckMate 77T exploratory stage III analysis by nodal status.
+NCT04025879,42587156,include,CheckMate 77T biomarker paper also updates overall randomized survival and comparative toxicity in Supplementary Table 9. Neoadjuvant treatment n=228 and 230.
+NCT04026412,42129521,include,"CheckMate 73L primary comparison. Table 2 safety n=282 dual immunotherapy, 318 nivolumab, 317 durvalumab."
+NCT04099251,37845511,include,CheckMate 76K randomized primary results with safety groups of 524 and 264.
+NCT04102098,42996872,exclude,Narrative review of hepatocellular carcinoma trials including IMbrave050.
+NCT04109066,39838118,include,Main randomized neoadjuvant breast cancer report with 262 and 255 treated. Registry splits the groups further.
+NCT04128696,31847708,exclude,Antibody development review mentions INDUCE-3 study status only.
+NCT04128696,41427951,uncertain,"INDUCE-3 reports the entire randomized comparison, but accrual stopped before optional phase III expansion. Table 3 safety n=159 feladilimab and 156 placebo with pembrolizumab."
+NCT04177108,38060199,include,"IPATunity170 both randomized cohorts reported separately from other trials. Table 3 safety n=57 and 58 for PD-L1 positive, 41, 43 and 43 for negative or unknown."
+NCT04194944,37870973,include,LIBRETTO-431 randomized results with safety in 158 and 98. Pembrolizumab was optional in the control group.
+NCT04194944,40980186,exclude,LIBRETTO-431 East Asian subgroup only.
+NCT04210115,33533655,exclude,KEYNOTE-975 trial design only.
+NCT04221945,39164924,exclude,Cervical cancer pharmacotherapy review cites KEYNOTE-A18.
+NCT04223856,39230571,exclude,FDA regulatory approval summary based on EV-302.
+NCT04223856,40795788,exclude,"EV-302 subgroup analyses by cisplatin eligibility, liver metastases and disease sites."
+NCT04223856,41563650,exclude,EV-302 pan-Asian subgroup only.
+NCT04246177,35119481,exclude,LEAP-012 trial design only.
+NCT04256421,37976444,include,SKYSCRAPER-02 randomized results with safety groups of 239 and 246.
+NCT04269200,37864337,include,"DUO-E main randomized comparison with safety groups of 236, 235 and 238."
+NCT04269200,40590327,exclude,DUO-E Japanese subgroup only.
+NCT04294810,42507968,include,SKYSCRAPER-01 primary randomized comparison. Table 2 safety n=267 tiragolumab and 263 placebo with atezolizumab.
+NCT04334759,35078853,exclude,DREAM3R study protocol without trial outcomes.
+NCT04471428,38552197,include,CONTACT-01 randomized results with safety groups of 185 and 167.
+NCT04619797,42060297,include,SKYSCRAPER-06 full randomized comparison. Table 2 safety n=267 tiragolumab plus atezolizumab and 272 pembrolizumab controls with chemotherapy.
+NCT04776148,38833658,include,LEAP-017 final randomized results with 238 and 235 treated. Registry shows 279 and 277.
+NCT04810078,42775742,exclude,Pharmacokinetic modelling to bridge subcutaneous nivolumab dosing.
+NCT04866017,42648750,include,"AdvanTIG-301 terminated early. All randomized patients enrolled under amendment 1 and none under amendment 2. Table 3 safety n=22, 18 and 22 for arms A, B and C."
+NCT04879368,36814222,exclude,INTEGRATE II trial design report before results.
+NCT04949256,38695479,exclude,LEAP-014 trial design only.
+NCT05002569,41109920,include,RELATIVITY-098 full randomized comparison. Table 2 safety n=543 nivolumab plus relatlimab and 545 nivolumab.
+NCT05111626,38308771,exclude,FIGHT reports a separate phase II trial and mentions this phase III trial as ongoing.
+NCT05224141,42900351,include,"KEYVIBE-008 primary comparison. Table 3 safety n=229 each for vibostolimab with pembrolizumab versus atezolizumab, both with chemotherapy."
+NCT05694013,37076159,exclude,ORIGAMA platform study protocol.
